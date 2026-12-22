@@ -1,0 +1,8 @@
+[
+  "test_xep_hang_shop.py::test_2000_shop_va_2000_cap_nhat",
+  "test_xep_hang_shop.py::test_cap_nhat_doi_vi_tri",
+  "test_xep_hang_shop.py::test_cung_diem_ma_nho_truoc",
+  "test_xep_hang_shop.py::test_k_bien",
+  "test_xep_hang_shop.py::test_ma_va_diem_khong_hop_le_trung",
+  "test_xep_hang_shop.py::test_thong_bao_va_thu_tu"
+]
